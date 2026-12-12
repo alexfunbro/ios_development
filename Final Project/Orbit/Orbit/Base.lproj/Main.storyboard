@@ -11,12 +11,45 @@
         <!--Orbit-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Orbit" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="NewsListViewController" customModule="Orbit" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="NA8-ba-RDs">
+                                <rect key="frame" x="16" y="173" width="361" height="32"/>
+                                <segments>
+                                    <segment title="Articles"/>
+                                    <segment title="Blogs"/>
+                                    <segment title="Reports"/>
+                                </segments>
+                            </segmentedControl>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="108" estimatedRowHeight="108" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="ksW-mX-QBJ">
+                                <rect key="frame" x="0.0" y="212" width="393" height="557"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="NewsCell" rowHeight="108" id="5Xe-ov-2Y5">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="108"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="5Xe-ov-2Y5" id="r1C-ct-Re4">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="108"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="ksW-mX-QBJ" secondAttribute="bottom" id="3Ed-Ke-wFP"/>
+                            <constraint firstItem="ksW-mX-QBJ" firstAttribute="top" secondItem="NA8-ba-RDs" secondAttribute="bottom" constant="8" id="Cy9-kI-pqN"/>
+                            <constraint firstItem="NA8-ba-RDs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="ElB-7m-tbX"/>
+                            <constraint firstItem="NA8-ba-RDs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="8" id="R7i-Gd-igb"/>
+                            <constraint firstItem="ksW-mX-QBJ" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="q7G-fj-VUr"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="NA8-ba-RDs" secondAttribute="trailing" constant="16" id="thB-Bf-4y6"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ksW-mX-QBJ" secondAttribute="trailing" id="urN-6v-ASG"/>
+                        </constraints>
                     </view>
                     <navigationItem key="navigationItem" title="Orbit" id="kX4-ni-1qV"/>
                 </viewController>
@@ -65,6 +98,7 @@
                 <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="ufT-Dv-FVm" sceneMemberID="viewController">
                     <toolbarItems/>
                     <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="kcX-ZD-iOZ">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </tabBar>
