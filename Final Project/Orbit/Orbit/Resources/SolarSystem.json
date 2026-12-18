@@ -1,0 +1,224 @@
+[
+  {
+    "name": "Mercury",
+    "summary": "The smallest planet and the closest to the Sun. A day there lasts longer than half its year.",
+    "radiusKm": 2439.7,
+    "colorHex": "#A8A29E",
+    "orbitalPeriodDays": 87.97,
+    "semiMajorAxisAU": 0.38709927,
+    "eccentricity": 0.20563593,
+    "meanLongitudeJ2000": 252.2503235,
+    "meanLongitudeRate": 149472.67411175,
+    "longitudeOfPerihelion": 77.45779628,
+    "moons": []
+  },
+  {
+    "name": "Venus",
+    "summary": "The hottest planet, wrapped in thick clouds of carbon dioxide. It spins backwards compared to most planets.",
+    "radiusKm": 6051.8,
+    "colorHex": "#E9C46A",
+    "orbitalPeriodDays": 224.7,
+    "semiMajorAxisAU": 0.72333566,
+    "eccentricity": 0.00677672,
+    "meanLongitudeJ2000": 181.9790995,
+    "meanLongitudeRate": 58517.81538729,
+    "longitudeOfPerihelion": 131.60246718,
+    "moons": []
+  },
+  {
+    "name": "Earth",
+    "summary": "Our home and the only world known to have life. Liquid water covers about 71% of its surface.",
+    "radiusKm": 6371.0,
+    "colorHex": "#4F8EF7",
+    "orbitalPeriodDays": 365.26,
+    "semiMajorAxisAU": 1.00000261,
+    "eccentricity": 0.01671123,
+    "meanLongitudeJ2000": 100.46457166,
+    "meanLongitudeRate": 35999.37244981,
+    "longitudeOfPerihelion": 102.93768193,
+    "moons": [
+      {
+        "name": "Moon",
+        "summary": "Earth's only natural satellite. It always shows the same side to us.",
+        "radiusKm": 1737.4,
+        "colorHex": "#C9C9C9",
+        "orbitalPeriodDays": 27.32,
+        "distanceKm": 384400
+      }
+    ]
+  },
+  {
+    "name": "Mars",
+    "summary": "The red planet, coloured by iron oxide dust. It has the tallest volcano in the Solar System, Olympus Mons.",
+    "radiusKm": 3389.5,
+    "colorHex": "#E76F51",
+    "orbitalPeriodDays": 686.98,
+    "semiMajorAxisAU": 1.52371034,
+    "eccentricity": 0.0933941,
+    "meanLongitudeJ2000": -4.55343205,
+    "meanLongitudeRate": 19140.30268499,
+    "longitudeOfPerihelion": -23.94362959,
+    "moons": [
+      {
+        "name": "Phobos",
+        "summary": "The larger, inner moon of Mars. It slowly spirals inward and may break apart one day.",
+        "radiusKm": 11.3,
+        "colorHex": "#8D7B68",
+        "orbitalPeriodDays": 0.32,
+        "distanceKm": 9376
+      },
+      {
+        "name": "Deimos",
+        "summary": "The small outer moon of Mars, probably a captured asteroid.",
+        "radiusKm": 6.2,
+        "colorHex": "#A39382",
+        "orbitalPeriodDays": 1.26,
+        "distanceKm": 23463
+      }
+    ]
+  },
+  {
+    "name": "Jupiter",
+    "summary": "The largest planet, a gas giant with a storm bigger than Earth: the Great Red Spot.",
+    "radiusKm": 69911,
+    "colorHex": "#D4A373",
+    "orbitalPeriodDays": 4332.59,
+    "semiMajorAxisAU": 5.202887,
+    "eccentricity": 0.04838624,
+    "meanLongitudeJ2000": 34.39644051,
+    "meanLongitudeRate": 3034.74612775,
+    "longitudeOfPerihelion": 14.72847983,
+    "moons": [
+      {
+        "name": "Io",
+        "summary": "The most volcanically active body in the Solar System.",
+        "radiusKm": 1821.6,
+        "colorHex": "#E9D758",
+        "orbitalPeriodDays": 1.77,
+        "distanceKm": 421700
+      },
+      {
+        "name": "Europa",
+        "summary": "Its icy crust likely hides a salty ocean, a top place to look for life.",
+        "radiusKm": 1560.8,
+        "colorHex": "#D9CBB0",
+        "orbitalPeriodDays": 3.55,
+        "distanceKm": 671100
+      },
+      {
+        "name": "Ganymede",
+        "summary": "The largest moon in the Solar System, bigger than Mercury.",
+        "radiusKm": 2634.1,
+        "colorHex": "#9C8F80",
+        "orbitalPeriodDays": 7.15,
+        "distanceKm": 1070400
+      },
+      {
+        "name": "Callisto",
+        "summary": "One of the most heavily cratered objects we know.",
+        "radiusKm": 2410.3,
+        "colorHex": "#6B5E55",
+        "orbitalPeriodDays": 16.69,
+        "distanceKm": 1882700
+      }
+    ]
+  },
+  {
+    "name": "Saturn",
+    "summary": "The ringed gas giant. Its density is so low that it would float in water.",
+    "radiusKm": 58232,
+    "colorHex": "#E9D8A6",
+    "orbitalPeriodDays": 10759.22,
+    "semiMajorAxisAU": 9.53667594,
+    "eccentricity": 0.05386179,
+    "meanLongitudeJ2000": 49.95424423,
+    "meanLongitudeRate": 1222.49362201,
+    "longitudeOfPerihelion": 92.59887831,
+    "moons": [
+      {
+        "name": "Titan",
+        "summary": "The only moon with a thick atmosphere and lakes of liquid methane.",
+        "radiusKm": 2574.7,
+        "colorHex": "#E0A458",
+        "orbitalPeriodDays": 15.95,
+        "distanceKm": 1221870
+      },
+      {
+        "name": "Enceladus",
+        "summary": "Shoots jets of water ice from a hidden ocean into space.",
+        "radiusKm": 252.1,
+        "colorHex": "#F1F5F9",
+        "orbitalPeriodDays": 1.37,
+        "distanceKm": 237948
+      },
+      {
+        "name": "Rhea",
+        "summary": "Saturn's second-largest moon, an icy and cratered world.",
+        "radiusKm": 763.8,
+        "colorHex": "#CBD5E1",
+        "orbitalPeriodDays": 4.52,
+        "distanceKm": 527108
+      }
+    ]
+  },
+  {
+    "name": "Uranus",
+    "summary": "An ice giant tilted on its side, so its poles take turns facing the Sun.",
+    "radiusKm": 25362,
+    "colorHex": "#90E0EF",
+    "orbitalPeriodDays": 30688.5,
+    "semiMajorAxisAU": 19.18916464,
+    "eccentricity": 0.04725744,
+    "meanLongitudeJ2000": 313.23810451,
+    "meanLongitudeRate": 428.48202785,
+    "longitudeOfPerihelion": 170.9542763,
+    "moons": [
+      {
+        "name": "Titania",
+        "summary": "The largest moon of Uranus, with huge canyons.",
+        "radiusKm": 788.4,
+        "colorHex": "#B8B8B8",
+        "orbitalPeriodDays": 8.71,
+        "distanceKm": 435910
+      },
+      {
+        "name": "Oberon",
+        "summary": "The outermost of the big Uranian moons, old and cratered.",
+        "radiusKm": 761.4,
+        "colorHex": "#9E9E9E",
+        "orbitalPeriodDays": 13.46,
+        "distanceKm": 583520
+      },
+      {
+        "name": "Miranda",
+        "summary": "Has some of the strangest terrain, including a 20 km cliff.",
+        "radiusKm": 235.8,
+        "colorHex": "#CFCFCF",
+        "orbitalPeriodDays": 1.41,
+        "distanceKm": 129390
+      }
+    ]
+  },
+  {
+    "name": "Neptune",
+    "summary": "The farthest planet, with the fastest winds measured in the Solar System.",
+    "radiusKm": 24622,
+    "colorHex": "#4361EE",
+    "orbitalPeriodDays": 60195,
+    "semiMajorAxisAU": 30.06992276,
+    "eccentricity": 0.00859048,
+    "meanLongitudeJ2000": -55.12002969,
+    "meanLongitudeRate": 218.45945325,
+    "longitudeOfPerihelion": 44.96476227,
+    "moons": [
+      {
+        "name": "Triton",
+        "summary": "Orbits backwards and has geysers of nitrogen. Likely a captured dwarf planet.",
+        "radiusKm": 1353.4,
+        "colorHex": "#F4C2C2",
+        "orbitalPeriodDays": 5.88,
+        "distanceKm": 354759
+      }
+    ]
+  }
+]
